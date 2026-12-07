@@ -1,0 +1,18 @@
+Повторный запуск current
+Отчёт сформирован: /home/takuya/Desktop/pz15/reports/current_summary.txt
+Код: 0
+Повторный запуск archive
+Отчёт сформирован: /home/takuya/Desktop/pz15/reports/archive_summary.txt
+Код: 0
+Содержимое reports/current_summary.txt:
+Отчёт: Сервисные обращения
+Выборка: current
+Всего записей: 8
+Закрыто: 5
+Часов: 16.00
+Содержимое reports/archive_summary.txt:
+Отчёт: Сервисные обращения
+Выборка: archive
+Всего записей: 6
+Закрыто: 3
+Часов: 11.50

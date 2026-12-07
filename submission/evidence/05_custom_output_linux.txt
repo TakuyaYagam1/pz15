@@ -1,0 +1,11 @@
+Команда: ['/run/current-system/sw/bin/python3', '/home/takuya/Desktop/pz15/run_report.py', '--dataset', 'current', '--output-dir', '/tmp/pz15_checks_tpgza17a/отдельные отчёты']
+Рабочий каталог: /home/takuya/Desktop/pz15
+Код: 0
+stdout: Отчёт сформирован: /tmp/pz15_checks_tpgza17a/отдельные отчёты/current_summary.txt
+stderr: Файл: /tmp/pz15_checks_tpgza17a/отдельные отчёты/current_summary.txt
+Содержимое UTF-8:
+Отчёт: Сервисные обращения
+Выборка: current
+Всего записей: 8
+Закрыто: 5
+Часов: 16.00

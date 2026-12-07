@@ -1,0 +1,5 @@
+Команда: python3 /tmp/pz15_checks_tpgza17a/negative/run_report.py --dataset current
+Рабочий каталог: /tmp/pz15_checks_tpgza17a
+Код: 1
+stdout: stderr: Сбой: FileNotFoundError: [Errno 2] No such file or directory: '/tmp/pz15_checks_tpgza17a/negative/data/requests_current.csv'
+Отчёт создан: False

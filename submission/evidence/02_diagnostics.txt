@@ -1,0 +1,13 @@
+current config= 'data/Requests_Current.csv' exists= False actual= data/requests_current.csv exists= True
+UTF-8= ﻿id;opened;status;hours | T-201;07.11.2026;ЗАКРЫТА;1,5 | T-202;07.11.2026;Открыта;2,25 |
+cp1251= п»їid;opened;status;hours | T-201;07.11.2026;Р-РђРљР Р«РўРђ;1,5 | T-202;07.11.2026;РћС‚
+default CSV fields= ['\ufeffid;opened;status;hours'] first= {'\ufeffid;opened;status;hours': 'T-201;07.11.2026;ЗАКРЫТА;1', None: ['5']}
+semicolon fields= ['\ufeffid', 'opened', 'status', 'hours'] first date= 07.11.2026 first hours= 1,5 statuses= ['В работе', 'ЗАКРЫТА', 'Закрыта', 'Открыта', 'закрыта']
+calculated count= 8 closed= 5 hours= 16.0
+archive config= 'data/Requests_Archive.csv' exists= False actual= data/requests_archive.csv exists= True
+UTF-8= id;opened;status;hours | T-181;18.10.2026;Закрыта;1,0 | T-182;19.10.2026;В работе;2,75 |
+cp1251= id;opened;status;hours | T-181;18.10.2026;Р-Р°РєСЂС‹С‚Р°;1,0 | T-182;19.10.2026;Р’ СЂР°
+default CSV fields= ['id;opened;status;hours'] first= {'id;opened;status;hours': 'T-181;18.10.2026;Закрыта;1', None: ['0']}
+semicolon fields= ['id', 'opened', 'status', 'hours'] first date= 18.10.2026 first hours= 1,0 statuses= ['В работе', 'ЗАКРЫТА', 'Закрыта', 'Открыта', 'закрыта']
+calculated count= 6 closed= 3 hours= 11.5
+reports directory exists= False

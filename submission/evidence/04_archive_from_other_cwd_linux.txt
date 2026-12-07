@@ -1,0 +1,11 @@
+Команда: ['/run/current-system/sw/bin/python3', '/home/takuya/Desktop/pz15/run_report.py', '--dataset', 'archive']
+Рабочий каталог: /tmp/pz15_checks_tpgza17a
+Код: 0
+stdout: Отчёт сформирован: /home/takuya/Desktop/pz15/reports/archive_summary.txt
+stderr: Файл: /home/takuya/Desktop/pz15/reports/archive_summary.txt
+Содержимое UTF-8:
+Отчёт: Сервисные обращения
+Выборка: archive
+Всего записей: 6
+Закрыто: 3
+Часов: 11.50

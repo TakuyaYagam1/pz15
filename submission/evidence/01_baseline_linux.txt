@@ -1,0 +1,27 @@
+ОС: PRETTY_NAME="NixOS 27.05 (Axolotl)"
+Архитектура: x86_64
+Python: Python 3.14.10
+Рабочий каталог: /home/takuya/Desktop/pz15
+
+Команда: python3 run_report.py --dataset current
+Сбой: FileNotFoundError: [Errno 2] No such file or directory: 'data\\Requests_Current.csv'
+Обработка завершена успешно
+Код выхода: 0
+
+Команда: python3 run_report.py --dataset archive
+Сбой: FileNotFoundError: [Errno 2] No such file or directory: 'data\\Requests_Archive.csv'
+Обработка завершена успешно
+Код выхода: 0
+
+Команда: python3 run_report.py --dataset current --output-dir /tmp/pz15_out
+Сбой: FileNotFoundError: [Errno 2] No such file or directory: 'data\\Requests_Current.csv'
+Обработка завершена успешно
+Код выхода: 0
+
+Самопроверка: python3 checks/check_project.py
+FAIL: current, каталог проекта - нет файла /tmp/pz15_9wq7w8ig/project/reports/current_summary.txt
+FAIL: archive, посторонний cwd - нет файла /tmp/pz15_9wq7w8ig/project/reports/archive_summary.txt
+FAIL: current, отдельный каталог - нет файла /tmp/pz15_9wq7w8ig/custom_out/current_summary.txt
+FAIL: отсутствующий исходный файл - требуются ненулевой код и честное сообщение об ошибке
+Результат самопроверки: 0/4. Выполните проверки на Windows и Linux отдельно.
+Код выхода: 1
